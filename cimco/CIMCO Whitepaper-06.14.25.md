@@ -46,7 +46,7 @@ The aim of CIMCO is to value ministry in a tangible way — allowing supporters 
 
 CIMCO is designed for use within and beyond the Project Pneuma ecosystem. Its utility grows with adoption and integration.
 
-- **Exchange for PNEUMA via Vessel App**: Users can exchange CIMCO for PNEUMA at values set by active ministry participation and exchange dynamics inside the Vessel App.
+- **Receive in Exchange for PNEUMA via Vessel App**: Once the Vessel App is built, ministry workers will be able to exchange the PNEUMA they earn for CIMCO, at values set by active ministry participation and exchange dynamics inside the app.
 - **Trade on StellarTerm**: CIMCO is openly tradable on platforms such as StellarTerm, allowing broader participation and support.
 - **Support Frontline Ministries**: Buy CIMCO and donate it to a ministry wallet. It will be used within the Vessel ecosystem or converted to fiat through third-party providers like MoneyGram.
 - **Participate in Ecosystem Growth**: CIMCO purchases fund liquidity pools, support onboarding, and resource development — helping to create a circular economy of faith.
@@ -78,7 +78,7 @@ CIMCO is governed under Carrier Inspiration Ministries until SODE tokens are rel
 
 - **Maximum Supply**: 144,000,000 CIMCO
 - **Supply Cap**: Fixed
-- **Reference**: 10x the supply of PNEUMA, allowing for scalability and trade support
+- **Reference**: 1,000x the supply of PNEUMA, allowing for scalability and trade support
 - 10% of total token issuance set apart for 72 Zambian-Based Ministries.
 
 ### Circulation

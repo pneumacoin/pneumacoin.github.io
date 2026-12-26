@@ -10,7 +10,7 @@ They will be integrated in and this Document updated as metric origin and quanti
 **Spiritual Theme:** The breath of life – PNEUMA's beginning  
 **Scriptural Foundation:** Genesis 2:7
 **Additional Notes:** 
-- 14,400 will be given to Zambian-Based Ministries. They have currently been set aside.
+- 10% of every release phase is set aside for gospel ministry in Zambia, 14,400 coins in all, released as ministry work is done. In this phase that is 1,000 of the 10,000.
 - All 144,000 coins have been minted, and the issuers account locked to increase trust. 
 
 **Phase 2: Unity of God**  

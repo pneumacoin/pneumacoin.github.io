@@ -40,10 +40,10 @@ PNEUMA is a deflationary cryptocurrency launched on the Stellar blockchain with 
     
 - **Deflationary**: Modeled after the scarcity of Bitcoin, capped forever at 144,000 tokens, symbolizing a complete and holy remnant (cf. Revelation 14:1).
     
-- **Faith-Rooted**: Designed to serve ministries, not markets. A portion of each transaction is redirected to vetted Zambian-based ministries.
+- **Faith-Rooted**: Designed to serve ministries, not markets. 10% of all PNEUMA, 14,400 coins, is set aside for gospel ministry in Zambia.
     
 
-PNEUMA is part of the broader **Project Pneuma infrastructure**, which includes the Vessel App, CIMCO (a public utility coin), and the future SODE governance token. PNEUMA itself is **not available for public trading** and is exclusively reserved as a **reward for verified ministry activity** documented through the Vessel App.
+PNEUMA is part of the broader **Project Pneuma infrastructure**, which includes the Vessel App, CIMCO (a public utility coin), and the future SODE governance token. PNEUMA itself is **not offered for sale or public trading** and is exclusively reserved as a **reward for verified ministry activity** documented through the Vessel App.
 
 The project is birthed out of the desire of Carrier Inspiration Ministries to strengthen the relationship in the church between the **United States and Zambia**, linking two parts of the global Church to fulfill the call of the Great Commission:
 
@@ -75,14 +75,21 @@ The ultimate vision of PNEUMA is that:
 - Financial participation would be spiritually transformative, aligning believers’ wallets with their witness.
     
 
-In this vision, each unit of PNEUMA — down to its smallest fraction 1/7th of a PNEUMA, the _Grain_ — is not a speculative asset, but a seed sown in faith.
+In this vision, each unit of PNEUMA — down to its smallest fraction, 0.0000001 of a PNEUMA, the _Grain_ — is not a speculative asset, but a seed sown in faith.
 
 > "Whoever sows generously will also reap generously." — _2 Corinthians 9:6_
 
 ---
 ## 3. Use Cases
 
-PNEUMA is a mission-based reward token used exclusively within the **Project Pneuma infrastructure**. While not publicly tradable on the open market, PNEUMA is designed to be exchangeable with **CIMCO** through the **Vessel App**, which will function both as a wallet and a streamlined exchange interface.
+PNEUMA is a mission-based reward token used exclusively within the **Project Pneuma infrastructure**. PNEUMA is not offered for sale. Once the **Vessel App** is built, PNEUMA is meant to be exchanged only for **CIMCO**, and only inside the app, which will be both a wallet and a simple exchange. The Stellar network does not enforce this rule. It is a commitment of the project, not a feature built into the coin.
+
+The planned cycle is:
+
+1. A ministry worker earns PNEUMA for verified ministry work.
+2. The worker exchanges PNEUMA for CIMCO inside the Vessel App.
+3. The PNEUMA returns to the project's distribution pool, to be given to other ministry workers.
+4. The worker trades the CIMCO for USDC, which returns the CIMCO to the market, and can then withdraw the USDC as cash through a service such as MoneyGram where it is available.
 
 The system includes:
 
@@ -97,7 +104,7 @@ These use cases describe how PNEUMA is practically applied by users, ministry wo
 
 ### 1. **Earn PNEUMA for Ministry Work**
 
-Log discipleship, evangelism, or ministry activity in the Vessel App. After review, verified actions will earn PNEUMA tokens. This is the only way to receive PNEUMA.
+Once the Vessel App is ready, workers will log discipleship, evangelism, or ministry activity there, and verified actions will earn PNEUMA. Until then, Carrier Inspiration Ministries gives out PNEUMA by hand. PNEUMA is earned, never bought.
 
 ### 2. **Regional Ministry Support**
 
@@ -235,7 +242,7 @@ The tokenomics of PNEUMA have been intentionally designed to support long-term s
 
 ### Circulation
 
-- **Initial Circulation:** 10,000 PNEUMA + 14,400 PNEUMA set aside for 72 Zambian-Based Ministries
+- **Initial Circulation:** 10,000 PNEUMA in phase 1. 10% of every release phase is set aside for gospel ministry in Zambia, 14,400 coins in all, released as ministry work is done.
     
 - **Current Status:** Tokens held in a distribution wallet for manual allocation during onboarding and early adoption
     
@@ -253,6 +260,8 @@ The tokenomics of PNEUMA have been intentionally designed to support long-term s
 
 ### Deflationary Model
 
+- **Fixed Supply:** The supply of PNEUMA and CIMCO is fixed, so no more can ever be created. If use of the coins grows while the supply stays the same, each coin could buy more over time. That is the deflationary effect we hope for, but it depends on real demand and is not guaranteed.
+    
 - **Design Inspiration:** Modeled after Bitcoin's scarcity and capped supply principles
     
 - **No Inflation:** Additional tokens cannot be minted once the supply cap is reached
@@ -271,7 +280,7 @@ Mark 13:10)
 
 PNEUMA is not designed for public trading or market speculation. Instead, its internal value is realized when exchanged for **CIMCO**, the project’s market-facing token. CIMCO serves to bridge external demand and internal mission by offering liquidity and tradability to users, while keeping PNEUMA reserved strictly for ministry impact.
 
-Additionally, **SODE** tokens — future governance tokens with a 2-year halflife and market value, and programmed with an inability to be traded — will be granted to active ministry participants as the network grows. These tokens will decentralize decision-making authority and bring governance closer to those living out the Gospel in real time in alignment with Jesus teaching, "
+Additionally, **SODE** tokens — future governance tokens with a 2-year halflife and no market value, and programmed with an inability to be traded — will be granted to active ministry participants as the network grows. These tokens will decentralize decision-making authority and bring governance closer to those living out the Gospel in real time in alignment with Jesus teaching, "
 
 >“And he sat down and called the twelve. And he said to them, ‘If anyone would be first, he must be last of all and servant of all.’”––*Mark 9:35*
 
@@ -292,7 +301,7 @@ This roadmap outlines the current status, next steps, and long-term vision for t
 
 ### Current Phase
 
-- **Token Creation:** Initial 144,000 PNEUMA tokens minted on the Stellar Blockchain. 10,000 being from distributed for distribution in phase 1 with 14,400 PNEUMA reserved for 72 Zambian-Based Ministries
+- **Token Creation:** Initial 144,000 PNEUMA tokens minted on the Stellar Blockchain. 10,000 are for distribution in phase 1. 14,400 of the 144,000 are reserved for 72 Zambian-Based Ministries, 10% of every release phase
     
 - **Distribution Structure:** Over 600 PNEUMA currently in circulation as of June 14, 2025
     
@@ -336,7 +345,7 @@ This roadmap outlines the current status, next steps, and long-term vision for t
     
 - **Geographic Anchoring:** Progress will be linked to the reach of the Gospel into specific regions
     
-- **Supply Completion:** The fixed supply of 144,000 PNEUMA will be distributed only as global gospel advancement milestones are fulfilled; the last stage milestones are meant to reflect the completion of The 
+- **Supply Completion:** The fixed supply of 144,000 PNEUMA will be distributed only as global gospel advancement milestones are fulfilled; the last stage milestones are meant to reflect the completion of The Great Commission. 
     
 
 > "Go therefore and make disciples of all nations..." — *Matthew 28:19–20*
@@ -443,7 +452,7 @@ PNEUMA operates on a streamlined and efficient blockchain architecture with futu
         
     - **Circle (USDC):** Stellar is a major on-chain platform for the USDC stablecoin
         
-    - **Wyre, Tempo, SDF anchors, and other fintech partners:** Allow fiat-to-crypto and crypto-to-fiat conversions
+    - **Tempo, SDF anchors, and other fintech partners:** Allow fiat-to-crypto and crypto-to-fiat conversions
         
     - These integrations enable users to send and receive value using familiar platforms, offering a path to practical adoption even for users without prior crypto experience
         

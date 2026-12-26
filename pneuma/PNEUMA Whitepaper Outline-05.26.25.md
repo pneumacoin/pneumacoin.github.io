@@ -46,7 +46,7 @@
 
 - **Total Supply:** Capped at 144,000 PNEUMA tokens (Revelation 14:1).
     
-- **Initial Circulation:** 1,000 PNEUMA currently in distribution.
+- **Initial Circulation:** 10,000 PNEUMA in the first release.
     
 - **Divisibility:** Each PNEUMA divisible to the 7th decimal (Luke 16:10).
     
@@ -54,7 +54,7 @@
         
 - **Deflationary Model:** Inspired by Bitcoin’s scarcity model; no additional tokens will be created beyond 144,000. Mimicked by slow release of coins in accordance with real world "proof of work" similar to Bitcoin's scarcity and deflation mechanisms.
     
-- **Transaction Tithe:** 1% of every transaction is automatically redirected to vetted Zambian ministries (2 Corinthians 9:10–12).
+- **Zambia Share:** 10% of every release phase is set aside for gospel ministry in Zambia, 14,400 coins in all, released as ministry work is done (2 Corinthians 9:10–12).
     
 
 ## 6. Roadmap
@@ -89,7 +89,7 @@
     
 - **Wallet Support:** Freighter, Albedo, LOBSTR, and eventually Vessel
     
-- **Smart Features:** Trustlines, 1% transaction re-routing for ministry support
+- **Smart Features:** Trustlines
     
 
 ## 9. Use Cases
