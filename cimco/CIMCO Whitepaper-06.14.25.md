@@ -83,7 +83,7 @@ CIMCO is governed under Carrier Inspiration Ministries until SODE tokens are rel
 
 ### Circulation
 
-- **Initial Circulation**: 10,000,000 CIMCO (+14,400,000 CIMCO) set aside for 72 Zambian Based Ministries.
+- **Initial Circulation**: 10,000,000 CIMCO in phase 1. 10% of every release phase is set aside for gospel ministry in Zambia, 14,400,000 coins in all for 72 Zambian-Based Ministries, released as ministry work is done.
 - **Current Status**: Allocated via onboarding and liquidity pools
 
 ### Exchange Model
